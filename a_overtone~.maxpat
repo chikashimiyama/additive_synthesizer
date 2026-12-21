@@ -44,7 +44,7 @@
 					"maxclass" : "newobj",
 					"numinlets" : 1,
 					"numoutlets" : 0,
-					"patching_rect" : [ 102.0, 282.0, 94.0, 22.0 ],
+					"patching_rect" : [ 116.0, 285.0, 94.0, 22.0 ],
 					"text" : "send~ #2-mix"
 				}
 

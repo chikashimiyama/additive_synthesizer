@@ -40,6 +40,18 @@
 		"assistshowspatchername" : 0,
 		"boxes" : [ 			{
 				"box" : 				{
+					"id" : "obj-61",
+					"maxclass" : "newobj",
+					"numinlets" : 0,
+					"numoutlets" : 1,
+					"outlettype" : [ "signal" ],
+					"patching_rect" : [ 1121.0, 44.0, 100.0, 22.0 ],
+					"text" : "additive~"
+				}
+
+			}
+, 			{
+				"box" : 				{
 					"format" : 6,
 					"id" : "obj-60",
 					"maxclass" : "flonum",
@@ -260,7 +272,7 @@
 						}
 ,
 						"classnamespace" : "box",
-						"rect" : [ 59.0, 111.0, 1412.0, 672.0 ],
+						"rect" : [ -84.0, 170.0, 1412.0, 672.0 ],
 						"bglocked" : 0,
 						"openinpresentation" : 0,
 						"default_fontsize" : 12.0,
@@ -288,7 +300,6 @@
 						"style" : "",
 						"subpatcher_template" : "",
 						"assistshowspatchername" : 0,
-						"visible" : 1,
 						"boxes" : [ 							{
 								"box" : 								{
 									"id" : "obj-25",
@@ -1081,6 +1092,20 @@
 			}
  ],
 		"dependency_cache" : [ 			{
+				"name" : "a_overtone~.maxpat",
+				"bootpath" : "~/Development/additive_synthesizer",
+				"patcherrelativepath" : ".",
+				"type" : "JSON",
+				"implicit" : 1
+			}
+, 			{
+				"name" : "additive~.maxpat",
+				"bootpath" : "~/Development/additive_synthesizer",
+				"patcherrelativepath" : ".",
+				"type" : "JSON",
+				"implicit" : 1
+			}
+, 			{
 				"name" : "overtone~.maxpat",
 				"bootpath" : "~/Development/additive_synthesizer",
 				"patcherrelativepath" : ".",
