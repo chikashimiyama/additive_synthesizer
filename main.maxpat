@@ -10,7 +10,7 @@
 		}
 ,
 		"classnamespace" : "box",
-		"rect" : [ 202.0, 169.0, 1330.0, 858.0 ],
+		"rect" : [ 2.0, 128.0, 1121.0, 571.0 ],
 		"bglocked" : 0,
 		"openinpresentation" : 0,
 		"default_fontsize" : 12.0,
@@ -40,18 +40,6 @@
 		"assistshowspatchername" : 0,
 		"boxes" : [ 			{
 				"box" : 				{
-					"id" : "obj-61",
-					"maxclass" : "newobj",
-					"numinlets" : 0,
-					"numoutlets" : 1,
-					"outlettype" : [ "signal" ],
-					"patching_rect" : [ 1121.0, 44.0, 100.0, 22.0 ],
-					"text" : "additive~"
-				}
-
-			}
-, 			{
-				"box" : 				{
 					"format" : 6,
 					"id" : "obj-60",
 					"maxclass" : "flonum",
@@ -72,7 +60,7 @@
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
 					"parameter_enable" : 0,
-					"patching_rect" : [ 459.0, 145.0, 20.0, 140.0 ],
+					"patching_rect" : [ 459.0, 122.0, 46.0, 172.0 ],
 					"size" : 5.0
 				}
 
@@ -106,7 +94,7 @@
 					"maxclass" : "comment",
 					"numinlets" : 1,
 					"numoutlets" : 0,
-					"patching_rect" : [ 762.0, 73.0, 150.0, 20.0 ],
+					"patching_rect" : [ 644.0, 73.0, 150.0, 20.0 ],
 					"text" : "overtones"
 				}
 
@@ -119,7 +107,7 @@
 					"numoutlets" : 1,
 					"outlettype" : [ "int" ],
 					"parameter_enable" : 0,
-					"patching_rect" : [ 1036.0, 388.0, 24.0, 24.0 ]
+					"patching_rect" : [ 838.0, 372.0, 24.0, 24.0 ]
 				}
 
 			}
@@ -130,7 +118,7 @@
 					"numinlets" : 2,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 1036.0, 445.0, 81.0, 22.0 ],
+					"patching_rect" : [ 838.0, 429.0, 81.0, 22.0 ],
 					"text" : "gate"
 				}
 
@@ -141,7 +129,7 @@
 					"maxclass" : "newobj",
 					"numinlets" : 1,
 					"numoutlets" : 0,
-					"patching_rect" : [ 1036.0, 487.0, 32.0, 22.0 ],
+					"patching_rect" : [ 838.0, 471.0, 32.0, 22.0 ],
 					"text" : "print"
 				}
 
@@ -153,7 +141,7 @@
 					"numinlets" : 0,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 1099.0, 391.0, 42.0, 22.0 ],
+					"patching_rect" : [ 901.0, 375.0, 42.0, 22.0 ],
 					"text" : "r input"
 				}
 
@@ -176,7 +164,7 @@
 					"numinlets" : 1,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 772.0, 363.0, 109.0, 22.0 ],
+					"patching_rect" : [ 654.0, 363.0, 109.0, 22.0 ],
 					"text" : "prepend overtones"
 				}
 
@@ -272,7 +260,7 @@
 						}
 ,
 						"classnamespace" : "box",
-						"rect" : [ -84.0, 170.0, 1412.0, 672.0 ],
+						"rect" : [ 428.0, 180.0, 1412.0, 672.0 ],
 						"bglocked" : 0,
 						"openinpresentation" : 0,
 						"default_fontsize" : 12.0,
@@ -302,24 +290,13 @@
 						"assistshowspatchername" : 0,
 						"boxes" : [ 							{
 								"box" : 								{
-									"id" : "obj-25",
-									"maxclass" : "newobj",
-									"numinlets" : 1,
-									"numoutlets" : 0,
-									"patching_rect" : [ 340.0, 119.0, 100.0, 22.0 ],
-									"text" : "s #0-distribution"
-								}
-
-							}
-, 							{
-								"box" : 								{
 									"id" : "obj-21",
 									"maxclass" : "newobj",
 									"numinlets" : 3,
 									"numoutlets" : 1,
 									"outlettype" : [ "signal" ],
-									"patching_rect" : [ 936.0, 320.0, 82.0, 22.0 ],
-									"text" : "overtone~ 10."
+									"patching_rect" : [ 936.0, 320.0, 76.0, 22.0 ],
+									"text" : "overtone~ 9."
 								}
 
 							}
@@ -331,7 +308,7 @@
 									"numoutlets" : 1,
 									"outlettype" : [ "signal" ],
 									"patching_rect" : [ 841.0, 320.0, 76.0, 22.0 ],
-									"text" : "overtone~ 9."
+									"text" : "overtone~ 8."
 								}
 
 							}
@@ -343,7 +320,7 @@
 									"numoutlets" : 1,
 									"outlettype" : [ "signal" ],
 									"patching_rect" : [ 651.0, 320.0, 76.0, 22.0 ],
-									"text" : "overtone~ 7."
+									"text" : "overtone~ 6."
 								}
 
 							}
@@ -355,7 +332,7 @@
 									"numoutlets" : 1,
 									"outlettype" : [ "signal" ],
 									"patching_rect" : [ 746.0, 320.0, 76.0, 22.0 ],
-									"text" : "overtone~ 8."
+									"text" : "overtone~ 7."
 								}
 
 							}
@@ -367,7 +344,7 @@
 									"numoutlets" : 1,
 									"outlettype" : [ "signal" ],
 									"patching_rect" : [ 556.0, 320.0, 76.0, 22.0 ],
-									"text" : "overtone~ 6."
+									"text" : "overtone~ 5."
 								}
 
 							}
@@ -379,7 +356,7 @@
 									"numoutlets" : 1,
 									"outlettype" : [ "signal" ],
 									"patching_rect" : [ 365.0, 320.0, 76.0, 22.0 ],
-									"text" : "overtone~ 4."
+									"text" : "overtone~ 3."
 								}
 
 							}
@@ -391,7 +368,7 @@
 									"numoutlets" : 1,
 									"outlettype" : [ "signal" ],
 									"patching_rect" : [ 460.0, 320.0, 76.0, 22.0 ],
-									"text" : "overtone~ 5."
+									"text" : "overtone~ 4."
 								}
 
 							}
@@ -499,7 +476,7 @@
 									"numoutlets" : 1,
 									"outlettype" : [ "signal" ],
 									"patching_rect" : [ 270.0, 320.0, 76.0, 22.0 ],
-									"text" : "overtone~ 3."
+									"text" : "overtone~ 2."
 								}
 
 							}
@@ -510,8 +487,8 @@
 									"numinlets" : 3,
 									"numoutlets" : 1,
 									"outlettype" : [ "signal" ],
-									"patching_rect" : [ 80.0, 320.0, 82.0, 22.0 ],
-									"text" : "overtone~ 1."
+									"patching_rect" : [ 80.0, 320.0, 76.0, 22.0 ],
+									"text" : "overtone~ 0."
 								}
 
 							}
@@ -523,7 +500,7 @@
 									"numoutlets" : 1,
 									"outlettype" : [ "signal" ],
 									"patching_rect" : [ 175.0, 320.0, 76.0, 22.0 ],
-									"text" : "overtone~ 2."
+									"text" : "overtone~ 1."
 								}
 
 							}
@@ -889,7 +866,7 @@
  ]
 					}
 ,
-					"patching_rect" : [ 1121.0, 78.5, 60.0, 22.0 ],
+					"patching_rect" : [ 974.0, 73.5, 60.0, 22.0 ],
 					"saved_object_attributes" : 					{
 						"description" : "",
 						"digest" : "",
@@ -912,7 +889,7 @@
 					"numoutlets" : 2,
 					"outlettype" : [ "", "" ],
 					"parameter_enable" : 0,
-					"patching_rect" : [ 772.0, 106.0, 304.0, 239.0 ],
+					"patching_rect" : [ 654.0, 106.0, 304.0, 239.0 ],
 					"setminmax" : [ 0.0, 1.0 ],
 					"size" : 20
 				}
@@ -927,7 +904,7 @@
 					"numoutlets" : 2,
 					"outlettype" : [ "signal", "" ],
 					"parameter_enable" : 0,
-					"patching_rect" : [ 1121.0, 131.5, 45.0, 147.0 ]
+					"patching_rect" : [ 974.0, 126.5, 45.0, 218.5 ]
 				}
 
 			}
@@ -937,7 +914,7 @@
 					"maxclass" : "ezdac~",
 					"numinlets" : 2,
 					"numoutlets" : 0,
-					"patching_rect" : [ 1121.0, 311.5, 45.0, 45.0 ]
+					"patching_rect" : [ 974.0, 373.0, 45.0, 45.0 ]
 				}
 
 			}
@@ -947,7 +924,7 @@
 					"maxclass" : "comment",
 					"numinlets" : 1,
 					"numoutlets" : 0,
-					"patching_rect" : [ 75.0, 97.0, 150.0, 20.0 ],
+					"patching_rect" : [ 75.0, 73.0, 150.0, 20.0 ],
 					"text" : "Additive Synthesizer"
 				}
 
@@ -1026,7 +1003,7 @@
 , 			{
 				"patchline" : 				{
 					"destination" : [ "obj-44", 0 ],
-					"midpoints" : [ 781.5, 410.5, 84.5, 410.5 ],
+					"midpoints" : [ 663.5, 410.5, 84.5, 410.5 ],
 					"source" : [ "obj-43", 0 ]
 				}
 
@@ -1092,20 +1069,6 @@
 			}
  ],
 		"dependency_cache" : [ 			{
-				"name" : "a_overtone~.maxpat",
-				"bootpath" : "~/Development/additive_synthesizer",
-				"patcherrelativepath" : ".",
-				"type" : "JSON",
-				"implicit" : 1
-			}
-, 			{
-				"name" : "additive~.maxpat",
-				"bootpath" : "~/Development/additive_synthesizer",
-				"patcherrelativepath" : ".",
-				"type" : "JSON",
-				"implicit" : 1
-			}
-, 			{
 				"name" : "overtone~.maxpat",
 				"bootpath" : "~/Development/additive_synthesizer",
 				"patcherrelativepath" : ".",
